@@ -1,4 +1,4 @@
-Welcome to the Hide-and-seek-for-Strinova wiki!
+# Welcome to the Hide-and-seek-for-Strinova wiki!<br>
 欢迎来到卡拉彼丘躲猫猫点位网站，我是喵小绘精灵，本网站为个人基于Canva设计制作，视频上传至哔哩哔哩。
 网站：https://dongetuanzi.my.canvasite.cn/
 哔哩哔哩：https://space.bilibili.com/1366390479/upload/video
