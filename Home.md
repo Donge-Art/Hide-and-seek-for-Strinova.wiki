@@ -1,11 +1,16 @@
 # Welcome to the Hide-and-seek-for-Strinova wiki! <br>
-欢迎来到卡拉彼丘躲猫猫点位网站，我是喵小绘精灵，本网站为个人基于Canva设计制作，视频上传至哔哩哔哩。<br>
+欢迎来到卡拉彼丘躲猫猫点位网站，我是喵小绘精灵，该网站为个人基于Canva设计制作，视频上传至哔哩哔哩。<br>
+
 网站（Website）：https://dongetuanzi.my.canvasite.cn/ <br>
 哔哩哔哩（Video）：https://space.bilibili.com/1366390479/upload/video <br>
-该站将记录卡拉彼丘的躲猫猫点位并及时更新，主要是伊薇特隐身后不易被发现的点位，一些由BUG导致的神秘点位，以及小黑屋类型的点位，常规点位不收录其中。<br>
-小绘并不鼓励大家在游戏中卡BUG导致影响其他玩家的游戏体验。<br>
 
-#English is translated by ai（There may be mistakes）<br>
+> 该站将记录卡拉彼丘的躲猫猫点位并及时更新，主要是伊薇特隐身后不易被发现的点位，一些由BUG导致的神秘点位，以及小黑屋类型的点位，常规点位不收录其中。<br>
+> 小绘并不鼓励大家在游戏中卡BUG导致影响其他玩家的游戏体验。<br>
+
+* At present, the Chinese version has been completed, and it may be updated in more languages on youtobe or other platforms_<br>
+
+`Translated by ai（There may be mistakes）` <br>
+
 Welcome to Strinova peekaboo spot site, I am the cat little drawing elf, this website is designed and produced based on Canva, the video uploaded to Bilibili.<br>
 The station will record Strinova's peekaboo points and update them in a timely way, mainly the points that are not easy to find after Yvette's invisibility, some mysterious points caused by bugs, and the small dark room type points, which are not included in the regular points.<br>
 I personally do not encourage you to have card bugs in the game that affect the game experience of other players.<br>
@@ -21,6 +26,8 @@ Strinovaの隠れんぼスポットウェブサイトへようこそ。私はネ
 Добро пожаловать на сайт с местами для игры в прятки в Strinova. Я – фея Мяосяохуэй. Этот сайт был разработан одним человеком с использованием Canva, а видео загружено на Bilibili.<br>
 Этот сайт будет записывать места для игры в прятки в Strinova и своевременно обновлять их. Основное внимание уделяется местам, где после исчезновения Иветт трудно обнаружить, а также загадочным местам, вызванным ошибками (BUG), и местам типа “темной комнаты”. Обычные места не включаются в список.<br>
 Кроме того, не поощряется использование ошибок (багов) в игре, что может повлиять на игровой опыт других игроков.<br>
+
+***
 
 更新日志（Log）：<br>
 2025年1月19日<br>
