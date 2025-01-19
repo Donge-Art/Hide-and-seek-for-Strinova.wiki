@@ -4,7 +4,7 @@
 哔哩哔哩（Video）：https://space.bilibili.com/1366390479/upload/video <br>
 该站将记录卡拉彼丘的躲猫猫点位并及时更新，主要是伊薇特隐身后不易被发现的点位，一些由BUG导致的神秘点位，以及小黑屋类型的点位，常规点位不收录其中。<br>
 小绘并不鼓励大家在游戏中卡BUG导致影响其他玩家的游戏体验。<br>
-#English is translated by ai（There may be mistakes）
+#English is translated by ai（There may be mistakes）<br>
 Welcome to Strinova peekaboo spot site, I am the cat little drawing elf, this website is designed and produced based on Canva, the video uploaded to Bilibili.<br>
 The station will record Strinova's peekaboo points and update them in a timely way, mainly the points that are not easy to find after Yvette's invisibility, some mysterious points caused by bugs, and the small dark room type points, which are not included in the regular points.<br>
 I personally do not encourage you to have card bugs in the game that affect the game experience of other players.<br>
