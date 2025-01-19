@@ -10,6 +10,18 @@ Welcome to Strinova peekaboo spot site, I am the cat little drawing elf, this we
 The station will record Strinova's peekaboo points and update them in a timely way, mainly the points that are not easy to find after Yvette's invisibility, some mysterious points caused by bugs, and the small dark room type points, which are not included in the regular points.<br>
 I personally do not encourage you to have card bugs in the game that affect the game experience of other players.<br>
 
+Strinovaの隠れんぼスポットウェブサイトへようこそ。私はネコの妖精、ミャオヒメです。このウェブサイトは個人がCanvaを使ってデザイン制作し、動画はビリビリにアップロードされています。<br>
+このサイトでは、Strinovaの隠れんぼスポットを記録し、随時更新していきます。主にイヴェットが隠れた後、見つかりにくいスポット、バグによって発生するミステリアスなスポット、そして「こっくう」タイプのスポットを紹介します。一般的なスポットは収録していません。<br>
+また、ゲーム中でバグを利用して他のプレイヤーのゲーム体験に影響を与えることを推奨していません。<br>
+
+스트리노바 숨바꼭질 포인트 웹사이트에 오신 것을 환영합니다. 저는 고양이 요정 래오샤오후이입니다. 이 웹사이트는 개인이 Canva를 기반으로 디자인 제작한 것이며, 동영상은 빌리빌리에 업로드되었습니다.<br>
+이 사이트는 Strinova의 숨바꼭질 포인트를 기록하고 적시에 업데이트합니다. 주로 이브테가 숨은 후 발견하기 어려운 포인트, 버그로 인한 신비한 포인트, 그리고 작은 검은 방 유형의 포인트를 소개합니다. 일반 포인트는 포함되지 않습니다.<br>
+또한 게임 중에 버그를 이용하여 다른 플레이어의 게임 경험에 영향을 미치는 것을 권장하지 않습니다.<br>
+
+Добро пожаловать на сайт с местами для игры в прятки в Strinova. Я – фея Мяосяохуэй. Этот сайт был разработан одним человеком с использованием Canva, а видео загружено на Bilibili.<br>
+Этот сайт будет записывать места для игры в прятки в Strinova и своевременно обновлять их. Основное внимание уделяется местам, где после исчезновения Иветт трудно обнаружить, а также загадочным местам, вызванным ошибками (BUG), и местам типа “темной комнаты”. Обычные места не включаются в список.<br>
+Кроме того, не поощряется использование ошибок (багов) в игре, что может повлиять на игровой опыт других игроков.<br>
+
 更新日志（Log）：<br>
 2025年1月19日<br>
 1.新增港口1个，柯西1个。<br>
